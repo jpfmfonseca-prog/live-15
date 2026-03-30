@@ -1,0 +1,18 @@
+console.log("hello world");
+alert("hello world");
+const name = prompt("Qual e o seu nome?");
+alert("Ola " + name);
+const age = prompt("Qual e a sua idade?");
+alert("Voce tem " + age + " anos");
+const city = prompt("Qual e a sua cidade?");
+alert("Voce mora em " + city);
+const email = prompt("Qual e o seu email?");
+alert("Seu email e " + email);
+const profession = prompt("Qual e a sua profissao?");
+alert("Voce e " + profession);
+console.log("Nome: " + name);
+console.log("Idade: " + age);
+console.log("Cidade: " + city);
+console.log("Email: " + email);
+console.log("Profissao: " + profession);
+console.log(`ola ${name}, voce tem ${age} anos, mora em ${city}, seu email e ${email} e sua profissao e ${profession}`);
